@@ -1,3 +1,5 @@
-# I'm now [@KewinDousse](https://github.com/KewinDousse)
+# Old account, I'm now [@KewinDousse](https://github.com/KewinDousse)
 
-This account only exists to reserve my old GitHub username in order not to be impersonated.
+This account just holds my former username so that nobody else can take it.
+
+Old links to `github.com/Protectator/<repo>` still redirect to the right place.
